@@ -1,6 +1,86 @@
 window.TOPCOG_CHANGELOGS = {
   "archmage-idle": [
     {
+      "date": "2026-12-17T16:00:00.000Z",
+      "displayDate": "December 17, 2026",
+      "body": "v3.1.10\n\nWhat's New in 3.1.10!\n\n- Actions now stop the first time they hit Action Level 100 on Steam and iOS too. Want to keep going? Just start them up again!\n- Check out the new Mercantile tree, all 38 new Sigil icons, and the new welcome back summary!\n- Combat opens faster and long lists of actions scroll more smoothly.\n\nOn iOS\n\n- New Wizard portrait app icon!\n- You can now collapse Appraisal and Mercantile cards and tap the search box in Storage to expand it.\n- You can turn off Action Tap Particles under Visuals in Settings.\n- The cheaper Bazaar upgrades, Academy fixes, and Cloud Sync fixes from 3.1.6 and 3.1.7 are here too!\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-17T13:00:00.000Z",
+      "displayDate": "December 17, 2026",
+      "body": "v3.1.9\n\nWhat's New in 3.1.9!\n\n- Actions now stop the first time they hit Action Level 100, including while you're away. Start one back up and it'll keep going as usual.\n- This works for Scavenging locations too, just like Diplomacy.\n\nSkills\n\n- Every upgrade in the Mercantile tree has its own icon, with paths showing what leads where.\n- Spruced up all 38 Sigil icons!\n- Tidied up the Cauldron and Chronomancy screens and made Mercantile funding cards more compact.\n- You can now swipe sideways to see all your action stats in one row.\n- Shorter Empower and Echo labels on Artifacts, and better contrast on disabled action buttons.\n\nOn Mobile\n\n- You can now collapse and expand Appraisal and Mercantile cards.\n- Tap the search box in Storage to give yourself more room to type.\n- Fixed popups leaving a gap at the bottom of the screen.\n- More reliable autosaves when you switch apps.\n- New Wizard portrait icon on Android!\n\nEverything Else\n\n- Combat opens faster, and long lists of actions scroll more smoothly.\n- It's easier to see what you earned while you were away with the new welcome back summary!\n- Bigger rows in Possible Drops and more compact filter and sort buttons in the Guild.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-14T23:00:00.000Z",
+      "displayDate": "December 14, 2026",
+      "body": "v3.1.8\n\nWhat's New in 3.1.8!\n\n- The Cloud Sync fixes from 3.1.7 are now on Android!\n- Spirit and slot names fit better on mobile.\n- The Scavenging map pin no longer covers up the Artifact badge.\n- Fixed particles popping out of locked actions.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-14T12:00:00.000Z",
+      "displayDate": "December 14, 2026",
+      "body": "v3.1.7\n\nWhat's New in 3.1.7!\n\n- Loading an altered world from the cloud now clears out your old bonuses, Scavenging levels, and Diplomacy levels.\n- Cloud Sync now counts your Animus progress in New Game Plus, just like the Game Log.\n- New Game++ and higher profiles now pick up changes to your Astral Web when you sync.\n- The cheaper Bazaar upgrades and the Academy fixes from 3.1.6 are now on Steam!\n- Moved the Scavenging map pin so you can see the Artifact badge.\n- Locked actions no longer give off particles when you click them.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-11T12:00:00.000Z",
+      "displayDate": "December 11, 2026",
+      "body": "v3.1.6\n\nWhat's New in 3.1.6!\n\n- Levels 5 through 8 of the Bazaar Bulk Sale Slider get cheaper starting in New Game++. By New Game+5 they cost 90% less!\n- Fixed the Academy showing the wrong Wizard XP for compressed lectures and the wrong time for Self-Study.\n- You can now turn off Action Tap Particles under Visuals in Settings.\n- Slowed down the moving background.\n- Old backups from game updates now get cleaned up to save space. We keep the latest one for each profile.\n- Fixed several crashes and freezes on Android, especially on devices running low on memory.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-07T21:00:00.000Z",
+      "displayDate": "December 7, 2026",
+      "body": "v3.1.5\n\nWhat's New in 3.1.5!\n\n- The new action effects and the latest Attunement fixes are now on Steam! Try clicking an action's name or icon.\n- Fixed Wizard icons disappearing in the Academy and on Wizard cards.\n- The Mercantile tree runs more smoothly on Steam and iOS.\n- On Steam, the game now keeps running when you minimize it. You can also turn off Action Tap Particles under Visuals in Settings.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-07T12:00:00.000Z",
+      "displayDate": "December 7, 2026",
+      "body": "v3.1.4\n\nWhat's New in 3.1.4!\n\n- The Attunement fixes from 3.1.3 are now on Android!\n- Fixed icons disappearing from Wizard cards and the Academy.\n- Fixed headers jumping around as you scroll and icons from the last screen hanging around when you switch skills.\n- Smoother scrolling in the Mercantile tree.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-04T12:00:00.000Z",
+      "displayDate": "December 4, 2026",
+      "body": "v3.1.3\n\nWhat's New in 3.1.3!\n\n- Fixed Attunement Echoes draining your Mana Pool while you were away, even when you were regenerating plenty of Mana.\n- Fixed you and your Animus losing out on Mana when you were both casting offline.\n- Running out of room in Storage no longer stops your Mana from refilling while you're away.\n- When several casts finish at once, you now cast only as many spells as you have Mana for.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-03T12:00:00.000Z",
+      "displayDate": "December 3, 2026",
+      "body": "v3.1.1\n\nWhat's New in 3.1.1!\n\n- Item tooltips and drop chance breakdowns now show how New Game Plus affects your chances of finding Insights, Epiphanies, Breakthroughs, and Eurekas.\n- Fixed the Animus Overview and Components tabs disappearing on tablets in landscape.\n- Fixed text and buttons getting cut off in Cloud Sync on mobile.\n- Cloud Sync now uses less data when you're idling.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-12-01T12:00:00.000Z",
+      "displayDate": "December 1, 2026",
+      "body": "v3.1.0\n\nWhat's New in 3.1.0!\n\n- Try tapping an action's name or icon! All 223 skill actions have their own little effects, from fluttering pages to bouncing sparks.\n- Every Study card in Appraisal now shows which item you'll study next and how much XP you'll get.\n- Wondering why a Shop price didn't change after a discount? Tap your Gold to see your discounts and how prices round.\n- Fixed losing Mana when loading a save with Mana Pool bonuses.\n- Fixed Wizard portraits covering up their stats.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-11-23T12:00:00.000Z",
+      "displayDate": "November 23, 2026",
+      "body": "v3.0.12\n\nWhat's New in 3.0.12!\n\n- Small Android update. No gameplay changes this time!\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-11-18T12:00:00.000Z",
+      "displayDate": "November 18, 2026",
+      "body": "v3.0.10\n\nWhat's New in 3.0.10!\n\n- All 24 Wizards got a touch-up, and each one now fires a different projectile in combat!\n- Spruced up the enemies and location icons too. Keep an eye out for the Frost Serpent!\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-11-17T17:00:00.000Z",
+      "displayDate": "November 17, 2026",
+      "body": "v3.0.9\n\nWhat's New in 3.0.9!\n\n- The Spirit cost and Echo Chance fixes from 3.0.8 are now on iOS!\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-11-17T12:00:00.000Z",
+      "displayDate": "November 17, 2026",
+      "body": "v3.0.8\n\nWhat's New in 3.0.8!\n\n- From New Game+++ on, Spirit costs now take into account how often you get the items from Commodity Swaps.\n- The Echo Chance upgrade in Meditation now shows how much you get per level.\n- Lined up the icons and numbers on action cards.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-11-11T12:00:00.000Z",
+      "displayDate": "November 11, 2026",
+      "body": "v3.0.7\n\nWhat's New in 3.0.7!\n\n- Down to your last few items in the Game Log? Once you're missing fewer than 10, tap a question mark to see the item's name and where to find it!\n- When creating a profile, you can now see which New Game Plus run you need to finish to unlock the next one.\n- Rewarded ads now stay quiet when the game is muted.\n- Attunement stats now wrap onto a second line on Steam.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
+      "date": "2026-11-09T12:00:00.000Z",
+      "displayDate": "November 9, 2026",
+      "body": "v3.0.6\n\nWhat's New in 3.0.6!\n\n- Combat is bigger and centered when you hold your tablet upright.\n- Fixed \"Missing Resources\" getting cut off in longer translations.\n- Fixed the status bar flashing on screen when you open the game on mobile.\n- Messages when you level up a skill, win a fight, or lose one now show up in your language.\n- Lots of translation fixes, especially in German!\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
       "date": "2026-11-04T12:00:00.000Z",
       "displayDate": "November 4, 2026",
       "body": "v3.0.4\n\nWhat's New in 3.0.4!\n\n- Fixed the game not starting on Windows when it's installed on a network drive. It'll now let you know to move it to a local drive instead.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
