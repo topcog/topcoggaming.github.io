@@ -1,6 +1,11 @@
 window.TOPCOG_CHANGELOGS = {
   "archmage-idle": [
     {
+      "date": "2026-12-17T22:00:00.000Z",
+      "displayDate": "December 17, 2026",
+      "body": "v3.2.0\n\nWhat's New in 3.2.0!\n\n- Every action card has new artwork! Even the six Spirit slots and Passive Anchoring got their own illustrations.\n- All 64 combat locations now have their own scenery!\n- Smoother animations and scrolling. Fixed action cards popping in late when you scroll quickly.\n- Removed the Pixi Compositor toggle from Settings. The game no longer needs it.\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
+    },
+    {
       "date": "2026-12-17T16:00:00.000Z",
       "displayDate": "December 17, 2026",
       "body": "v3.1.10\n\nWhat's New in 3.1.10!\n\n- Actions now stop the first time they hit Action Level 100 on Steam and iOS too. Want to keep going? Just start them up again!\n- Check out the new Mercantile tree, all 38 new Sigil icons, and the new welcome back summary!\n- Combat opens faster and long lists of actions scroll more smoothly.\n\nOn iOS\n\n- New Wizard portrait app icon!\n- You can now collapse Appraisal and Mercantile cards and tap the search box in Storage to expand it.\n- You can turn off Action Tap Particles under Visuals in Settings.\n- The cheaper Bazaar upgrades, Academy fixes, and Cloud Sync fixes from 3.1.6 and 3.1.7 are here too!\n\nThanks for playing! Please don't hesitate to reach out if you have any problems!"
